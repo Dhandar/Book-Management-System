@@ -61,11 +61,6 @@ Then set `VITE_API_URL` to your API endpoint.
 | year         | Number |
 | description  | String |
 
-4. Copy your endpoint URL and add to `.env`:
-
-```
-VITE_API_URL=https://YOUR-ID.mockapi.io/api/v1/books
-```
 
 ### Option B: JSON Server (local dev)
 
